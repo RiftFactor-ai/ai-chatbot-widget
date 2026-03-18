@@ -18,8 +18,8 @@
 
   var DEFAULT_CONFIG = {
     businessName: "Our Business",
-    primaryColor: "#6C3AED",   // Vibrant purple
-    accentColor: "#A78BFA",
+    primaryColor: "#059669",   // Emerald green
+    accentColor: "#34d399",
     position: "right",         // "right" | "left"
     greeting: "Hi there! I'm the RiftFactor AI assistant. How can I help you today?",
     placeholder: "Type a message...",
@@ -138,7 +138,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3), 0 0 0 0 rgba(108, 58, 237, 0.4);
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3), 0 0 0 0 rgba(5, 150, 105, 0.4);
         z-index: 99999;
         transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
         animation: rf-pulse 2.5s infinite;
@@ -154,8 +154,8 @@
       #rf-chat-bubble svg { width: 28px; height: 28px; }
 
       @keyframes rf-pulse {
-        0%, 100% { box-shadow: 0 4px 24px rgba(0,0,0,0.3), 0 0 0 0 rgba(108,58,237,0.4); }
-        50% { box-shadow: 0 4px 24px rgba(0,0,0,0.3), 0 0 0 10px rgba(108,58,237,0); }
+        0%, 100% { box-shadow: 0 4px 24px rgba(0,0,0,0.3), 0 0 0 0 rgba(5,150,105,0.4); }
+        50% { box-shadow: 0 4px 24px rgba(0,0,0,0.3), 0 0 0 10px rgba(5,150,105,0); }
       }
 
       /* Chat window */
@@ -281,7 +281,7 @@
         background: #262640;
         border-bottom-left-radius: 4px;
       }
-      .rf-msg-bot strong { color: #c4b5fd; }
+      .rf-msg-bot strong { color: #6ee7b7; }
       .rf-msg-user {
         align-self: flex-end;
         background: linear-gradient(135deg, ${primary}, ${accent});
@@ -325,9 +325,9 @@
       .rf-quick-btn {
         padding: 7px 14px;
         border-radius: 20px;
-        border: 1px solid rgba(167, 139, 250, 0.3);
-        background: rgba(108, 58, 237, 0.1);
-        color: ${accent};
+        border: 1px solid rgba(5, 150, 105, 0.35);
+        background: rgba(5, 150, 105, 0.12);
+        color: #fff;
         font-size: 12.5px;
         font-weight: 500;
         cursor: pointer;
@@ -335,7 +335,7 @@
         white-space: nowrap;
       }
       .rf-quick-btn:hover {
-        background: rgba(108, 58, 237, 0.25);
+        background: rgba(5, 150, 105, 0.3);
         border-color: ${accent};
       }
 
@@ -460,7 +460,7 @@
       '<div class="rf-messages" id="rf-messages"></div>',
       '<div class="rf-quick-replies" id="rf-quick-replies"></div>',
       '<div class="rf-input-area">',
-      '  <input class="rf-input" id="rf-input" type="text" placeholder="' + config.placeholder + '" autocomplete="off" />',
+      '  <input class="rf-input" id="rf-input" type="text" placeholder="' + config.placeholder + '" aria-label="Type your message" autocomplete="off" />',
       '  <button class="rf-send-btn" id="rf-send-btn" aria-label="Send">' + ICONS.send + "</button>",
       "</div>",
       '<div class="rf-powered">Powered by <a href="https://riftfactor.com" target="_blank" rel="noopener">RiftFactor</a></div>',
