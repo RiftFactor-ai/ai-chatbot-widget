@@ -178,6 +178,6 @@ MIT License. Free for commercial and personal use.
 ---
 
 <p align="center">
-  <strong>Built by <a href="https://github.com/RiftFactor-ai">RiftFactor</a></strong><br/>
+  <strong>Built by <a href="https://riftfactor.ai">RiftFactor</a></strong><br/>
   <em>AI solutions for modern businesses</em>
 </p>
