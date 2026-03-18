@@ -463,7 +463,7 @@
       '  <input class="rf-input" id="rf-input" type="text" placeholder="' + config.placeholder + '" aria-label="Type your message" autocomplete="off" />',
       '  <button class="rf-send-btn" id="rf-send-btn" aria-label="Send">' + ICONS.send + "</button>",
       "</div>",
-      '<div class="rf-powered">Powered by <a href="https://riftfactor.com" target="_blank" rel="noopener">RiftFactor</a></div>',
+      '<div class="rf-powered">Powered by <a href="https://github.com/RiftFactor-ai" target="_blank" rel="noopener">RiftFactor</a></div>',
     ].join("\n");
 
     container.appendChild(bubble);
